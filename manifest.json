@@ -1,0 +1,72 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Minecraft Essentials v2.20.4 (BP) ChatFix + Quests Pro v4",
+    "description": "§eMinecraft §aEssentials + §6Quest Builder Pro v4\n§l§eEnable: §cBeta APIs | 1.21.130x",
+    "min_engine_version": [
+      1,
+      21,
+      130
+    ],
+    "uuid": "0332b1ea-6ae8-494f-9c36-e710724e771f",
+    "version": [
+      2,
+      20,
+      9
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "6fb7f4d4-5f58-470d-b39b-c42100283ea2",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c022f157-4583-4c5e-ad08-a5828f8d0783",
+      "entry": "scripts/load.js",
+      "version": [
+        1,
+        0,
+        5
+      ]
+    }
+  ],
+  "capabilities": [
+    "script_eval"
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "beta"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-net",
+      "version": "1.0.0-beta"
+    },
+    {
+      "uuid": "152fe5a4-9a44-461a-9dc4-187188aed939",
+      "version": [
+        2,
+        20,
+        9
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Paoeni"
+    ],
+    "license": "MIT",
+    "url": "https://mcpedl.com/user/paoo/"
+  }
+}
